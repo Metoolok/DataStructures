@@ -28,40 +28,6 @@ public class Main {
         System.out.println("DLL after remove() of last node:");
         myDLL.printList();
 
-
-        /*
-            EXPECTED OUTPUT:
-            ----------------
-            DLL before remove():
-            1
-            2
-            3
-            4
-            5
-
-            Removed node:
-            3
-            DLL after remove() in middle:
-            1
-            2
-            4
-            5
-
-            Removed node:
-            1
-            DLL after remove() of first node:
-            2
-            4
-            5
-
-            Removed node:
-            5
-            DLL after remove() of last node:
-            2
-            4
-
-        */
-
     }
 
 }
