@@ -1,1 +1,1 @@
-package HashTables;
+package DataStructures.HashTables;
